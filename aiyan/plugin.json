@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aiyan",
+  "version": "0.1.0",
+  "description": "Grant research for US nonprofits from Aiyan's records: open grants, funders and their giving, and how well a funder fits your organization.",
+  "author": {
+    "name": "Aiyan",
+    "url": "https://aiyan.co"
+  },
+  "license": "proprietary",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Aiyan",
+        "shortDescription": "Grant research for nonprofits",
+        "longDescription": "Aiyan answers grant questions for US nonprofits from its own records instead of the open web: open federal and foundation grant notices, foundations and the grants they have paid, nonprofit filings and finances, potential funders for your organization, and how well up to three funders fit it. Every answer names its sources and dates, and says plainly when Aiyan has no record. Sign in with your Aiyan account; each answer counts as one of your organization's Aiyan questions.",
+        "developerName": "Aiyan",
+        "category": "Productivity",
+        "websiteURL": "https://aiyan.co",
+        "supportURL": "https://aiyan.co/support",
+        "privacyPolicyURL": "https://aiyan.co/privacy",
+        "termsOfServiceURL": "https://aiyan.co/terms",
+        "defaultPrompt": [
+          "Using Aiyan, how well do three funders fit our organization?",
+          "Using Aiyan, find funders for our program.",
+          "Using Aiyan, check if we're eligible for a grant."
+        ],
+        "composerIcon": "./assets/logo.svg",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}

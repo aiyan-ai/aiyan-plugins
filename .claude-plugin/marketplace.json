@@ -1,0 +1,15 @@
+{
+  "name": "aiyan-plugins",
+  "owner": {
+    "name": "Aiyan",
+    "url": "https://aiyan.co"
+  },
+  "description": "Aiyan's plugin for Claude: grant research for US nonprofits from Aiyan's records.",
+  "plugins": [
+    {
+      "name": "aiyan",
+      "source": "./aiyan",
+      "description": "Grant research for US nonprofits from Aiyan's records."
+    }
+  ]
+}

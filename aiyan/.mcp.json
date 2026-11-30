@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "aiyan": { "type": "http", "url": "https://mcp.aiyan.co/mcp" }
+  }
+}

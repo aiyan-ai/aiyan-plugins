@@ -1,0 +1,17 @@
+{
+  "name": "aiyan",
+  "displayName": "Aiyan",
+  "version": "0.1.0",
+  "description": "Grant research for US nonprofits from Aiyan's records: open grants, funders and their giving, and how well a funder fits your organization.",
+  "author": {
+    "name": "Aiyan",
+    "url": "https://aiyan.co"
+  },
+  "homepage": "https://aiyan.co",
+  "license": "proprietary",
+  "icon": "./assets/logo.svg",
+  "privacyPolicyUrl": "https://aiyan.co/privacy",
+  "supportUrl": "https://aiyan.co/support",
+  "termsOfServiceUrl": "https://aiyan.co/terms",
+  "keywords": ["grants", "nonprofits", "funders", "foundations", "fundraising"]
+}
