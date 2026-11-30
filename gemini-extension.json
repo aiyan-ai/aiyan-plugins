@@ -1,0 +1,11 @@
+{
+  "name": "aiyan",
+  "version": "0.1.0",
+  "description": "Aiyan answers grant questions for US nonprofits from its own records instead of the open web: open federal and foundation grant notices, foundations and the grants they have paid, nonprofit filings and finances, potential funders for your organization, and how well up to three funders fit it. Every answer names its sources and dates, and says plainly when Aiyan has no record. Sign in with your Aiyan account; each answer counts as one of your organization's Aiyan questions.",
+  "mcpServers": {
+    "aiyan": {
+      "httpUrl": "https://mcp.aiyan.co/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
