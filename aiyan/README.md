@@ -6,9 +6,15 @@
   Aiyan
 </h1>
 
-Aiyan answers grant questions for US nonprofits from its own records: open federal and foundation grant notices, foundations and the grants they have paid, nonprofit filings and finances, potential funders for an organization, and how well up to three funders fit it. Every answer names its sources and dates, and says plainly when Aiyan holds no record.
+Aiyan ([aiyan.co](https://aiyan.co)) helps US nonprofits find the funders and grants worth their time, without trawling the open web. It answers from its own records of foundation filings, open grant notices and nonprofit finances, and tells you plainly when it has no record.
 
 This plugin connects your AI tool to Aiyan and adds one skill, `aiyan-grant-research`, which tells the tool which Aiyan tool answers which question. You sign in with your Aiyan account when you first connect, and each answer counts as one of your organization's Aiyan questions.
+
+## Questions to try
+
+- Which foundations might fund our after-school reading program in Ohio?
+- How well do the Kresge, Joyce and Knight foundations fit us?
+- What open grants close in the next 60 days for food banks in Texas?
 
 ## Install
 

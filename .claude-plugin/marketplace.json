@@ -9,7 +9,15 @@
     {
       "name": "aiyan",
       "source": "./aiyan",
-      "description": "Grant research for US nonprofits from Aiyan's records."
+      "displayName": "Aiyan",
+      "description": "Ask Claude which funders might back your nonprofit, which grants are open now, and how well a funder fits you. Every answer comes from Aiyan's records, with its source and date.",
+      "author": {
+        "name": "Aiyan",
+        "url": "https://aiyan.co"
+      },
+      "homepage": "https://aiyan.co",
+      "category": "Research",
+      "tags": ["grants", "nonprofits", "funders", "foundations"]
     }
   ]
 }
