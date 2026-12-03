@@ -9,9 +9,5 @@
   },
   "homepage": "https://aiyan.co",
   "license": "proprietary",
-  "icon": "./assets/logo.svg",
-  "privacyPolicyUrl": "https://aiyan.co/privacy",
-  "supportUrl": "https://aiyan.co/support",
-  "termsOfServiceUrl": "https://aiyan.co/terms",
   "keywords": ["grants", "nonprofits", "funders", "foundations", "fundraising"]
 }
