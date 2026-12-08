@@ -3,8 +3,7 @@
   "mcpServers": {
     "aiyan": {
       "type": "streamable-http",
-      "url": "https://mcp.aiyan.co/mcp",
-      "extensions": { "com.openai": { "auth": { "type": "oauth", "client": { "mode": "dcr" } } } }
+      "url": "https://mcp.aiyan.co/mcp"
     }
   }
 }
