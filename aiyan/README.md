@@ -16,44 +16,9 @@ This plugin connects your AI tool to Aiyan and adds one skill, `aiyan-grant-rese
 - How well do the Kresge, Joyce and Knight foundations fit us?
 - What open grants close in the next 60 days for food banks in Texas?
 
-## Install
+## Setup
 
-### Claude, ChatGPT or Gemini on the web
-
-In your app's connector settings, add Aiyan as a custom connector with this address, then sign in with your Aiyan account:
-
-```text
-https://mcp.aiyan.co/mcp
-```
-
-[Aiyan's support page](https://aiyan.co/support) has the steps for each app.
-
-### Claude Code
-
-```shell
-claude plugin install aiyan --marketplace aiyan-ai/aiyan-plugins
-```
-
-Then run `/mcp`, choose aiyan and sign in. This needs Claude Code 2.1.275 or later.
-
-### Antigravity
-
-```shell
-gemini extensions install https://github.com/aiyan-ai/aiyan-plugins
-```
-
-Then sign in to aiyan when Antigravity asks. In the Antigravity command line (`agy`), you can instead clone this repository and run `agy plugin install <folder>/aiyan`, then open `/plugin`, expand aiyan under Installed and choose Sign in.
-
-### Let your AI tool install it
-
-Paste this into Claude Code or Antigravity, and it installs Aiyan for you:
-
-```text
-Install the Aiyan plugin for me, then tell me how to sign in.
-- Claude Code: run `claude plugin install aiyan --marketplace aiyan-ai/aiyan-plugins` (Claude Code 2.1.275 or later). Then tell me to run /mcp, choose aiyan and sign in.
-- Antigravity: run `gemini extensions install https://github.com/aiyan-ai/aiyan-plugins`, then tell me to sign in to aiyan when Antigravity asks. If that command isn't available, clone https://github.com/aiyan-ai/aiyan-plugins into a temporary folder and run `agy plugin install <that folder>/aiyan`, then tell me to open /plugin, expand aiyan under Installed and choose Sign in.
-Signing in opens Aiyan's sign-in page in my browser, and I sign in there myself. Never type a password for me.
-```
+This plugin connects your AI tool to Aiyan, and you sign in with your Aiyan account the first time you use it. [Aiyan's support page](https://aiyan.co/support) has the setup steps for each app.
 
 ## Help
 

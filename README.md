@@ -19,7 +19,7 @@ Start a question with "Using Aiyan", so your tool knows to ask Aiyan.
 | Using Aiyan, find funders for our program.                   | Potential funders for your organization, local and national, and open grants that fit the program |
 | Using Aiyan, check if we're eligible for a grant.            | The grant notice's own eligibility rules, deadline and award amounts                              |
 
-## Install
+## Setup
 
 ### Claude, ChatGPT or Gemini on the web
 
@@ -29,34 +29,9 @@ In your app's connector settings, add Aiyan as a custom connector with this addr
 https://mcp.aiyan.co/mcp
 ```
 
-[Aiyan's support page](https://aiyan.co/support) has the steps for each app.
+### Claude Code and Antigravity
 
-### Claude Code
-
-```shell
-claude plugin install aiyan --marketplace aiyan-ai/aiyan-plugins
-```
-
-Then run `/mcp`, choose aiyan and sign in. This needs Claude Code 2.1.275 or later.
-
-### Antigravity
-
-```shell
-gemini extensions install https://github.com/aiyan-ai/aiyan-plugins
-```
-
-Then sign in to aiyan when Antigravity asks. In the Antigravity command line (`agy`), you can instead clone this repository and run `agy plugin install <folder>/aiyan`, then open `/plugin`, expand aiyan under Installed and choose Sign in.
-
-### Let your AI tool install it
-
-Paste this into Claude Code or Antigravity, and it installs Aiyan for you:
-
-```text
-Install the Aiyan plugin for me, then tell me how to sign in.
-- Claude Code: run `claude plugin install aiyan --marketplace aiyan-ai/aiyan-plugins` (Claude Code 2.1.275 or later). Then tell me to run /mcp, choose aiyan and sign in.
-- Antigravity: run `gemini extensions install https://github.com/aiyan-ai/aiyan-plugins`, then tell me to sign in to aiyan when Antigravity asks. If that command isn't available, clone https://github.com/aiyan-ai/aiyan-plugins into a temporary folder and run `agy plugin install <that folder>/aiyan`, then tell me to open /plugin, expand aiyan under Installed and choose Sign in.
-Signing in opens Aiyan's sign-in page in my browser, and I sign in there myself. Never type a password for me.
-```
+[Aiyan's support page](https://aiyan.co/support) has the setup steps for each app, including Claude Code and Antigravity. You sign in with your Aiyan account the first time you use it.
 
 ## Your account and your questions
 
@@ -67,8 +42,8 @@ You sign in to Aiyan in your own browser, so your AI tool never sees your passwo
 | Folder or file                                                                | What it is                                                                                                        |
 | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
 | [`aiyan/`](aiyan)                                                             | The plugin for Claude Code, ChatGPT and Antigravity: the connection to Aiyan and the `aiyan-grant-research` skill |
-| [`gemini-extension.json`](gemini-extension.json) and [`GEMINI.md`](GEMINI.md) | The extension Antigravity installs with `gemini extensions install`                                               |
-| [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json)          | The listing Claude Code reads to install the plugin                                                               |
+| [`gemini-extension.json`](gemini-extension.json) and [`GEMINI.md`](GEMINI.md) | The extension Antigravity reads from this repository's root                                                       |
+| [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json)          | The listing Claude Code reads to find the plugin                                                                  |
 
 Aiyan publishes this repository from its own source, so changes made here are replaced at the next release. To report a problem or suggest a change, write to [support@aiyan.co](mailto:support@aiyan.co).
 

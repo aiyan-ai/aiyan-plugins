@@ -1,7 +1,6 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aiyan",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Grant research for US nonprofits from Aiyan's records: open grants, funders and their giving, and how well a funder fits your organization.",
   "author": {
     "name": "Aiyan",
